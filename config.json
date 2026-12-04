@@ -1,0 +1,58 @@
+{
+  "User": "Alexandru Ioan Anghel",
+  "Project": "C2C-Pass-Digital",
+  "Organization": "cgk-qpark",
+  "RequiredHours": 8,
+  "ScheduleTime": "17:00",
+  "DataSource": "SevenPace",
+  "WorkOrders": [
+    {
+      "Id": "QPRK400.100",
+      "Description": "User stories and tasks",
+      "HoursJsonPath": ""
+    },
+    {
+      "Id": "QPRK403.100",
+      "Description": "Incidents and change requests",
+      "HoursJsonPath": ""
+    }
+  ],
+  "WorkOrderMapping": {
+    "ParentTypeToWorkOrder": {
+      "User Story": "QPRK400.100",
+      "Incident": "QPRK403.100",
+      "Change Request": "QPRK403.100",
+      "CR": "QPRK403.100"
+    }
+  },
+  "Mock": {
+    "AzureHours": {
+      "QPRK400.100": 0,
+      "QPRK403.100": 0
+    }
+  },
+  "SevenPace": {
+    "BaseUrl": "https://cgk-qpark.timehub.7pace.com",
+    "ApiVersion": "v3.2",
+    "TokenEnvironmentVariable": "",
+    "CredentialTarget": "SubmittingHoursNotifier-7pace",
+    "TimeoutSeconds": 30
+  },
+  "Camis": {
+    "Mode": "Manual"
+  },
+  "Integrations": {
+    "Outlook": {
+      "Enabled": false,
+      "Endpoint": "",
+      "TokenEnvironmentVariable": "",
+      "CredentialTarget": ""
+    },
+    "Teams": {
+      "Enabled": false,
+      "Endpoint": "",
+      "TokenEnvironmentVariable": "",
+      "CredentialTarget": ""
+    }
+  }
+}
