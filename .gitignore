@@ -1,0 +1,6 @@
+config.json
+.env
+*.log
+credentials.json
+secrets.json
+config.json
